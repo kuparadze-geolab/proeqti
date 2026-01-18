@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../css/signin.css" />
+    <title>შესვლა</title>
+  </head>
+  <body>
+    <header>
+      <a href="index.html"
+        ><img id="logo" src="../images/logo.png" alt="Logo"
+      /></a>
+      <nav>
+        <ul>
+          <li><a href="../index.html">მთავარი</a></li>
+          <li><a href="../pages/about.html">ჩვენს შესახებ</a></li>
+          <li><a href="../pages/services.html">სერვისები</a></li>
+          <li><a href="../pages/news.html">სიახლე</a></li>
+          <li><a href="../pages/contact.html">კონტაქტი</a></li>
+        </ul>
+      </nav>
+      <div class="signin">
+        <ul>
+          <li><a id="active" href="../pages/signin.html">შესვლა</a></li>
+        </ul>
+      </div>
+    </header>
+    <div class="container">
+      <form action="#" method="post" class="signin-form">
+        <h2>შესვლა</h2>
+        <label for="username">მომხმარებლის სახელი:</label>
+        <input type="text" name="username" required placeholder="შეიყვანეთ მომხმარებლის სახელი" />
+
+        <label for="password">პაროლი:</label>
+        <input type="password" name="password" required placeholder="შეიყვანეთ თქვენი პაროლი"/>
+
+        <div class="options-row">
+      <div class="remember">
+        <input type="checkbox" id="remember" name="remember" />
+        <label for="remember">დამიმახსოვრე</label>
+      </div>
+      <a href="#" class="forgot-password">დაგავიწყდა პაროლი?</a>
+    </div>
+        <button type="submit">შესვლა</button>     
+      </form>
+  </body>
+</html>

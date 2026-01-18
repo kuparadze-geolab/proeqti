@@ -1,0 +1,235 @@
+/*
+* Prefixed by https://autoprefixer.github.io
+* PostCSS: v8.4.14,
+* Autoprefixer: v10.4.7
+* Browsers: last 4 version
+*/
+
+@import "reset.scss";
+@import "variables.scss";
+@import url("https://cdn.web-fonts.ge/fonts/archyedt-bold/css/archyedt-bold.min.css");
+#logo {
+	width: 100px;
+	height: auto;
+}
+body {
+	background-color: $background-color;
+	font-family: $main-font;
+	display: -webkit-box;
+	display: -ms-flexbox;
+	display: flex;
+	-webkit-box-pack: center;
+	    -ms-flex-pack: center;
+	        justify-content: center;
+	-webkit-box-align: center;
+	    -ms-flex-align: center;
+	        align-items: center;
+	padding-top: 120px;
+}
+header {
+	background-color: $secondary-color;
+	display: -webkit-box;
+	display: -ms-flexbox;
+	display: flex;
+	-ms-flex-pack: distribute;
+	    justify-content: space-around;
+	-webkit-box-align: center;
+	    -ms-flex-align: center;
+	        align-items: center;
+	position: fixed;
+	width: 100%;
+	border-bottom: 1px solid $borders;
+	top: 0;
+	z-index: 1000;
+	padding: 10px 0;
+	gap: 20px;
+}
+nav ul {
+	display: -webkit-box;
+	display: -ms-flexbox;
+	display: flex;
+	gap: 25px;
+	padding-left: 80px;
+	padding-right: 80px;
+	-webkit-box-align: center;
+	    -ms-flex-align: center;
+	        align-items: center;
+}
+nav a,.signin a {
+	text-decoration: none;
+	color: $accent-color;
+	font-size: 22px;
+	display: inline-block;
+	padding: 10px;
+}
+nav a:hover,.signin a:hover {
+	-webkit-box-shadow: 0 0 10px $borders;
+	        box-shadow: 0 0 10px $borders;
+	-webkit-transform: scale(1.05);
+	    -ms-transform: scale(1.05);
+	        transform: scale(1.05);
+	-webkit-transition: all 0.1s ease-in-out;
+	-o-transition: all 0.1s ease-in-out;
+	transition: all 0.1s ease-in-out;
+	border-radius: 10px;
+}
+.signin ul {
+	display: -webkit-box;
+	display: -ms-flexbox;
+	display: flex;
+	gap: 10px;
+}
+.signin a {
+	border: 1px solid $borders;
+	border-radius: 10px;
+	padding: 5px;
+}
+#active {
+	color: $text-color;
+	font-weight: 800;
+}
+.container {
+	border-radius: 15px;
+	background-color: $secondary-color;
+	margin: auto;
+	padding: 50px 20px;
+	width: 400px;
+	border: 1px solid $borders;
+	-webkit-box-shadow: 0 0 10px;
+	        box-shadow: 0 0 10px;
+}
+.signin-form {
+	-webkit-box-align: center;
+	    -ms-flex-align: center;
+	        align-items: center;
+	display: -webkit-box;
+	display: -ms-flexbox;
+	display: flex;
+	-webkit-box-orient: vertical;
+	-webkit-box-direction: normal;
+	    -ms-flex-direction: column;
+	        flex-direction: column;
+}
+.container h2 {
+	font-size: 30px;
+	margin: 20px;
+}
+input[type="text"],input[type="password"] {
+	width: 300px;
+	height: 30px;
+	border-radius: 10px;
+	margin-bottom: 15px;
+}
+button[type="submit"] {
+	margin: 10px;
+	width: 300px;
+	height: 40px;
+	border-radius: 10px;
+	background-color: $accent-color;
+	font-size: 20px;
+	font-family: $main-font;
+}
+.options-row {
+	display: -webkit-box;
+	display: -ms-flexbox;
+	display: flex;
+	-webkit-box-pack: justify;
+	    -ms-flex-pack: justify;
+	        justify-content: space-between;
+	-webkit-box-align: center;
+	    -ms-flex-align: center;
+	        align-items: center;
+	gap: 50px;
+}
+.forgot-password {
+	color: $accent-color;
+}
+@media (max-width: 768px) {
+	header {
+		-ms-flex-wrap: wrap;
+		    flex-wrap: wrap;
+		padding: 10px 0;
+		gap: 5px;
+	}
+	#logo {
+		width: 50px;
+	}
+	nav ul {
+		padding-left: 15px;
+		padding-right: 15px;
+		gap: 12px;
+		-ms-flex-wrap: wrap;
+		    flex-wrap: wrap;
+		-webkit-box-pack: center;
+		    -ms-flex-pack: center;
+		        justify-content: center;
+	}
+	.signin a, nav a {
+		font-size: 12px;
+		padding: 8px 12px;
+	}
+	.signin ul {
+		gap: 8px;
+	}
+	.container {
+		width: 100%;
+		max-width: 400px;
+	}
+	input[type="text"],input[type="password"],button[type="submit"] {
+		width: 100%;
+	}
+}
+@media (max-width: 480px) {
+	header {
+		padding: 8px 0;
+		-ms-flex-pack: distribute;
+		    justify-content: space-around;
+		gap: 8px;
+	}
+	#logo {
+		width: 30px;
+		margin-left: 5px;
+	}
+	nav ul {
+		gap: 2px;
+		-webkit-box-orient: horizontal;
+		-webkit-box-direction: normal;
+		    -ms-flex-direction: row;
+		        flex-direction: row;
+		-ms-flex-wrap: wrap;
+		    flex-wrap: wrap;
+		-webkit-box-pack: start;
+		    -ms-flex-pack: start;
+		        justify-content: flex-start;
+		width: 100%;
+	}
+	.signin a, nav a {
+		font-size: 8px;
+		padding: 2px;
+		display: -webkit-box;
+		display: -ms-flexbox;
+		display: flex;
+		-webkit-box-orient: horizontal;
+		-webkit-box-direction: normal;
+		    -ms-flex-direction: row;
+		        flex-direction: row;
+	}
+	.container {
+		width: 90%;
+		padding: 30px 15px;
+	}
+	.container h2 {
+		font-size: 24px;
+	}
+	input[type="text"],input[type="password"],button[type="submit"] {
+		width: 100%;
+		height: 35px;
+	}
+	.options-row {
+		-webkit-box-orient: vertical;
+		-webkit-box-direction: normal;
+		    -ms-flex-direction: column;
+		        flex-direction: column;
+		gap: 15px;
+	}
+}

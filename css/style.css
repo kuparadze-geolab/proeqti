@@ -1,0 +1,432 @@
+/*
+* Prefixed by https://autoprefixer.github.io
+* PostCSS: v8.4.14,
+* Autoprefixer: v10.4.7
+* Browsers: last 4 version
+*/
+@import url("https://cdn.web-fonts.ge/fonts/archyedt-bold/css/archyedt-bold.min.css");
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 100%;
+  font: inherit;
+  vertical-align: baseline;
+}
+
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure,
+footer, header, hgroup, menu, nav, section {
+  display: block;
+}
+
+body {
+  line-height: 1;
+}
+
+ol, ul {
+  list-style: none;
+}
+
+blockquote, q {
+  quotes: none;
+}
+
+blockquote:before, blockquote:after,
+q:before, q:after {
+  content: "";
+  content: none;
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+#logo {
+  width: 100px;
+  height: auto;
+}
+
+body {
+  background-color: #ebebeb;
+  font-family: "ArchyEDT-Bold", sans-serif;
+  padding-top: 60px;
+}
+
+footer, header {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-pack: distribute;
+  justify-content: space-around;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+}
+
+header {
+  background-color: #cacaca;
+  position: fixed;
+  width: 100%;
+  border-bottom: 1px solid #111111;
+  top: 0;
+  z-index: 1000;
+}
+
+nav ul {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 25px;
+  padding-left: 100px;
+  padding-right: 100px;
+}
+
+nav a, .signin a {
+  text-decoration: none;
+  color: #666666;
+  font-size: 22px;
+  display: inline-block;
+  padding: 10px;
+}
+
+.signin a {
+  border: 1px solid #111111;
+  border-radius: 10px;
+  padding: 5px;
+}
+
+nav a:hover {
+  -webkit-box-shadow: 0 0 10px #111111;
+  box-shadow: 0 0 10px #111111;
+  -webkit-transform: scale(1.05);
+  -ms-transform: scale(1.05);
+  transform: scale(1.05);
+  -webkit-transition: all 0.2s ease-in-out;
+  -o-transition: all 0.2s ease-in-out;
+  transition: all 0.2s ease-in-out;
+  border-radius: 10px;
+}
+
+.signin ul {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 10px;
+}
+
+.signin a:hover {
+  -webkit-box-shadow: 0 0 10px #111111;
+  box-shadow: 0 0 10px #111111;
+  -webkit-transform: scale(1.05);
+  -ms-transform: scale(1.05);
+  transform: scale(1.05);
+  -webkit-transition: all 0.1s ease-in-out;
+  -o-transition: all 0.1s ease-in-out;
+  transition: all 0.1s ease-in-out;
+}
+
+#active {
+  color: #0f0f0f;
+  font-weight: 800;
+}
+
+#ldr {
+  width: 100%;
+  height: auto;
+}
+
+h1 {
+  margin-top: 20px;
+  text-align: center;
+  margin-bottom: 20px;
+  color: #0f0f0f;
+  font-size: 70px;
+}
+
+.album-list {
+  margin-top: 20px;
+  text-align: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  -ms-flex-line-pack: justify;
+  align-content: space-between;
+}
+
+.album-list a, footer a {
+  text-decoration: none;
+  color: #0f0f0f;
+}
+
+.album-item {
+  width: 300px;
+  height: 450px;
+  margin: 20px;
+  display: inline-block;
+  background-color: #cacaca;
+  border-radius: 5%;
+  vertical-align: top;
+}
+
+.album-item:hover, #footer-links a:hover, #links img:hover, .signin a:hover {
+  -webkit-box-shadow: 0 0 10px #111111;
+  box-shadow: 0 0 10px #111111;
+  -webkit-transform: scale(1.05);
+  -ms-transform: scale(1.05);
+  transform: scale(1.05);
+  -webkit-transition: all 0.1s ease-in-out;
+  -o-transition: all 0.1s ease-in-out;
+  transition: all 0.1s ease-in-out;
+}
+
+.album-item img {
+  margin: 25px;
+}
+
+.album-item h2, .album-item p {
+  margin: 10px;
+  color: #0f0f0f;
+  font-size: 20px;
+}
+
+.album-item p {
+  margin: 20px;
+  font-size: 14px;
+}
+
+footer {
+  padding: 20px;
+  margin: 40px 100px;
+  border-top: 2px solid #111111;
+}
+
+#footer-links {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: horizontal;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: row;
+  flex-direction: row;
+  gap: 50px;
+}
+
+#links, #links ul, #privacy, #sites {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: column;
+  flex-direction: column;
+}
+
+#links ul {
+  -webkit-box-orient: horizontal;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: row;
+  flex-direction: row;
+}
+
+#footer-links a:hover, #links img:hover {
+  border-radius: 5px;
+}
+
+footer a {
+  margin: 5px 0;
+  padding: 5px;
+}
+
+#links {
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+}
+
+#links img, #logos img {
+  width: 30px;
+  height: auto;
+  margin: 0 10px;
+  padding: 5px;
+}
+
+#logos img {
+  width: auto;
+  height: 40px;
+}
+
+@media (max-width: 768px) {
+  body {
+    padding-top: 50px;
+  }
+  header {
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+    padding: 10px 0;
+    gap: 5px;
+  }
+  #logo {
+    width: 50px;
+  }
+  nav ul {
+    padding-left: 15px;
+    padding-right: 15px;
+    gap: 12px;
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+  }
+  .signin a, nav a {
+    font-size: 12px;
+    padding: 8px 12px;
+  }
+  .signin ul {
+    gap: 8px;
+  }
+  h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+  }
+  .album-item {
+    width: 250px;
+    height: 380px;
+    margin: 15px;
+  }
+  .album-item img {
+    margin: 20px;
+    width: 210px;
+  }
+  .album-item h2 {
+    font-size: 15px;
+  }
+  .album-item p {
+    font-size: 12px;
+  }
+  footer {
+    margin: 20px;
+    padding: 20px 15px;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: column;
+    flex-direction: column;
+    -webkit-box-align: start;
+    -ms-flex-align: start;
+    align-items: flex-start;
+    gap: 20px;
+  }
+  #footer-links {
+    -webkit-box-orient: horizontal;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: row;
+    flex-direction: row;
+    gap: 20px;
+    width: 100%;
+  }
+  #links, #privacy, #sites {
+    width: 100%;
+  }
+  #links ul {
+    -webkit-box-orient: horizontal;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: row;
+    flex-direction: row;
+    -webkit-box-pack: start;
+    -ms-flex-pack: start;
+    justify-content: flex-start;
+    gap: 15px;
+  }
+  footer a {
+    margin: 3px 0;
+  }
+}
+@media (max-width: 480px) {
+  body {
+    padding-top: 30px;
+  }
+  header {
+    padding: 8px 0;
+    -ms-flex-pack: distribute;
+    justify-content: space-around;
+    gap: 8px;
+  }
+  #logo {
+    width: 30px;
+    margin-left: 5px;
+  }
+  nav ul {
+    gap: 2px;
+    -webkit-box-orient: horizontal;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: row;
+    flex-direction: row;
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+    -webkit-box-pack: start;
+    -ms-flex-pack: start;
+    justify-content: flex-start;
+    width: 100%;
+  }
+  .signin a, nav a {
+    font-size: 8px;
+    padding: 2px;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: horizontal;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: row;
+    flex-direction: row;
+  }
+  h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+  }
+  .album-item {
+    width: 100%;
+    max-width: 200px;
+    height: 300px;
+    margin: 10px auto;
+  }
+  .album-item img {
+    margin: 15px;
+    width: 170px;
+  }
+  .album-item h2 {
+    font-size: 12px;
+  }
+  .album-item p {
+    font-size: 8px;
+  }
+  footer {
+    padding: 10px;
+    margin: 10px;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: column;
+    flex-direction: column;
+  }
+  #footer-links {
+    gap: 15px;
+  }
+  #links img, #logos img {
+    width: 20px;
+    height: 20px;
+    margin: 0 5px;
+  }
+}/*# sourceMappingURL=style.css.map */

@@ -1,0 +1,592 @@
+/*
+* Prefixed by https://autoprefixer.github.io
+* PostCSS: v8.4.14,
+* Autoprefixer: v10.4.7
+* Browsers: last 4 version
+*/
+
+@import "reset.scss";
+@import "variables.scss";
+@import url("https://cdn.web-fonts.ge/fonts/archyedt-bold/css/archyedt-bold.min.css");
+#logo {
+	width: 100px;
+	height: auto;
+}
+body {
+	background-color: $background-color;
+	font-family: $main-font;
+	padding-top: 120px;
+}
+header {
+	background-color: $secondary-color;
+	display: -webkit-box;
+	display: -ms-flexbox;
+	display: flex;
+	-ms-flex-pack: distribute;
+	    justify-content: space-around;
+	-webkit-box-align: center;
+	    -ms-flex-align: center;
+	        align-items: center;
+	position: fixed;
+	width: 100%;
+	border-bottom: 1px solid $borders;
+	top: 0;
+	z-index: 1000;
+	padding: 10px 0;
+	gap: 20px;
+}
+nav ul {
+	display: -webkit-box;
+	display: -ms-flexbox;
+	display: flex;
+	gap: 25px;
+	padding-left: 100px;
+	padding-right: 100px;
+}
+nav a,.signin a {
+	text-decoration: none;
+	color: $accent-color;
+	font-size: 22px;
+	display: inline-block;
+	padding: 10px;
+}
+nav a:hover,.signin a:hover {
+	-webkit-box-shadow: 0 0 10px $borders;
+	        box-shadow: 0 0 10px $borders;
+	-webkit-transform: scale(1.05);
+	    -ms-transform: scale(1.05);
+	        transform: scale(1.05);
+	-webkit-transition: all 0.1s ease-in-out;
+	-o-transition: all 0.1s ease-in-out;
+	transition: all 0.1s ease-in-out;
+	border-radius: 10px;
+}
+.signin ul {
+	display: -webkit-box;
+	display: -ms-flexbox;
+	display: flex;
+	gap: 10px;
+}
+.signin a {
+	border: 1px solid $borders;
+	border-radius: 10px;
+	padding: 5px;
+}
+#active {
+	color: $text-color;
+	font-weight: 800;
+}
+footer,header {
+	display: -webkit-box;
+	display: -ms-flexbox;
+	display: flex;
+	-ms-flex-pack: distribute;
+	    justify-content: space-around;
+	-webkit-box-align: center;
+	    -ms-flex-align: center;
+	        align-items: center;
+}
+h1 {
+	font-size: 70px;
+	color: $text-color;
+	text-align: center;
+}
+h2 {
+	font-size: 30px;
+	color: $text-color;
+	margin-bottom: 20px;
+}
+.news-container {
+	max-width: 1200px;
+	margin: 0 auto;
+	padding: 20px;
+}
+.news-item {
+	display: -webkit-box;
+	display: -ms-flexbox;
+	display: flex;
+	gap: 20px;
+	-webkit-box-align: start;
+	    -ms-flex-align: start;
+	        align-items: flex-start;
+	margin: 50px;
+	padding-top: 50px;
+	border-top: 1px solid $borders;
+}
+.news-video {
+	-ms-flex-negative: 0;
+	    flex-shrink: 0;
+}
+.news-text {
+	display: -webkit-box;
+	display: -ms-flexbox;
+	display: flex;
+	-webkit-box-orient: vertical;
+	-webkit-box-direction: normal;
+	    -ms-flex-direction: column;
+	        flex-direction: column;
+	gap: 8px;
+}
+footer {
+	padding: 20px;
+	margin: 40px 100px;
+	border-top: 2px solid $borders;
+}
+#footer-links {
+	display: -webkit-box;
+	display: -ms-flexbox;
+	display: flex;
+	-webkit-box-orient: horizontal;
+	-webkit-box-direction: normal;
+	    -ms-flex-direction: row;
+	        flex-direction: row;
+	gap: 50px;
+}
+#links,#privacy,#sites {
+	display: -webkit-box;
+	display: -ms-flexbox;
+	display: flex;
+	-webkit-box-orient: vertical;
+	-webkit-box-direction: normal;
+	    -ms-flex-direction: column;
+	        flex-direction: column;
+}
+#links ul {
+	display: -webkit-box;
+	display: -ms-flexbox;
+	display: flex;
+	-webkit-box-orient: horizontal;
+	-webkit-box-direction: normal;
+	    -ms-flex-direction: row;
+	        flex-direction: row;
+}
+#footer-links a:hover,#links img:hover,.album-item:hover,.signin a:hover {
+	-webkit-box-shadow: 0 0 10px $borders;
+	        box-shadow: 0 0 10px $borders;
+	-webkit-transform: scale(1.05);
+	    -ms-transform: scale(1.05);
+	        transform: scale(1.05);
+	-webkit-transition: all 0.1s ease-in-out;
+	-o-transition: all 0.1s ease-in-out;
+	transition: all 0.1s ease-in-out;
+	border-radius: 5px;
+}
+footer a {
+	margin: 5px 0;
+	padding: 5px;
+	text-decoration: none;
+	color: $text-color;
+}
+#links {
+	-webkit-box-align: center;
+	    -ms-flex-align: center;
+	        align-items: center;
+}
+#links img,#logos img {
+	margin: 0 10px;
+	padding: 5px;
+}
+#links img {
+	width: 30px;
+	height: auto;
+}
+#logos img {
+	width: auto;
+	height: 40px;
+}
+.add-comment input {
+	-webkit-box-flex: 1;
+	    -ms-flex: 1;
+	        flex: 1;
+	padding: 8px;
+	margin-right: 10px;
+	border: 1px solid $borders;
+	border-radius: 5px;
+	width: 80%;
+}
+.add-comment button {
+	padding: 8px 14px;
+	cursor: pointer;
+	border: 1px solid $borders;
+	border-radius: 5px;
+	background-color: $secondary-color;
+	color: $text-color;
+}
+.comments-section {
+	max-width: 600px;
+	margin: 100px auto;
+	padding: 20px;
+	border: 1px solid $borders;
+	border-radius: 10px;
+}
+.comments-section h2 {
+	margin-bottom: 20px;
+}
+.comment {
+	border-bottom: 1px solid #ddd;
+	padding: 12px 0;
+}
+.comment-header {
+	display: -webkit-box;
+	display: -ms-flexbox;
+	display: flex;
+	-webkit-box-pack: justify;
+	    -ms-flex-pack: justify;
+	        justify-content: space-between;
+	font-size: 14px;
+	margin-bottom: 6px;
+}
+.username {
+	font-weight: bold;
+}
+.date {
+	color: #888;
+}
+.comment-text {
+	font-size: 15px;
+	color: #333;
+}
+@media (max-width: 768px) {
+	header {
+		-ms-flex-wrap: wrap;
+		    flex-wrap: wrap;
+		padding: 10px 0;
+		gap: 5px;
+	}
+	#logo {
+		width: 50px;
+	}
+	nav ul {
+		padding-left: 15px;
+		padding-right: 15px;
+		gap: 12px;
+		-ms-flex-wrap: wrap;
+		    flex-wrap: wrap;
+		-webkit-box-pack: center;
+		    -ms-flex-pack: center;
+		        justify-content: center;
+	}
+	.signin a,nav a {
+		font-size: 14px;
+		padding: 8px 12px;
+	}
+	.signin ul {
+		gap: 8px;
+	}
+	h1 {
+		font-size: 48px;
+	}
+	.news-container {
+		padding: 15px;
+	}
+	.news-item {
+		-webkit-box-orient: horizontal;
+		-webkit-box-direction: normal;
+		    -ms-flex-direction: row;
+		        flex-direction: row;
+		-webkit-box-align: center;
+		    -ms-flex-align: center;
+		        align-items: center;
+		margin: 30px 15px;
+		padding-top: 30px;
+	}
+	.news-video {
+		width: 150px;
+		height: 100px;
+	}
+	.news-text {
+		width: 100%;
+	}
+	footer {
+		margin: 20px;
+		padding: 20px 15px;
+		-webkit-box-orient: vertical;
+		-webkit-box-direction: normal;
+		    -ms-flex-direction: column;
+		        flex-direction: column;
+		-webkit-box-align: start;
+		    -ms-flex-align: start;
+		        align-items: flex-start;
+		gap: 20px;
+	}
+	#footer-links {
+		-webkit-box-orient: horizontal;
+		-webkit-box-direction: normal;
+		    -ms-flex-direction: row;
+		        flex-direction: row;
+		gap: 20px;
+		width: 100%;
+	}
+	#links,#privacy,#sites {
+		width: 100%;
+	}
+	#links ul {
+		-webkit-box-orient: horizontal;
+		-webkit-box-direction: normal;
+		    -ms-flex-direction: row;
+		        flex-direction: row;
+		-webkit-box-pack: start;
+		    -ms-flex-pack: start;
+		        justify-content: flex-start;
+		gap: 15px;
+	}
+	.add-comment input {
+		width: 60%;
+		margin-bottom: 10px;
+	}
+	.add-comment button {
+		width: 20%;
+		font-size: 12px;
+	}
+}
+@media (max-width: 480px) {
+	header {
+		padding: 8px 0;
+		-ms-flex-pack: distribute;
+		    justify-content: space-around;
+		gap: 8px;
+	}
+	#logo {
+		width: 30px;
+		margin-left: 5px;
+	}
+	nav ul {
+		gap: 2px;
+		-webkit-box-orient: horizontal;
+		-webkit-box-direction: normal;
+		    -ms-flex-direction: row;
+		        flex-direction: row;
+		-ms-flex-wrap: wrap;
+		    flex-wrap: wrap;
+		-webkit-box-pack: start;
+		    -ms-flex-pack: start;
+		        justify-content: flex-start;
+		width: 100%;
+	}
+	.signin a,nav a {
+		font-size: 14px;
+		padding: 6px 8px;
+	}
+	h1 {
+		font-size: 32px;
+	}
+	h2 {
+		font-size: 20px;
+	}
+	.news-container {
+		padding: 10px;
+	}
+	.news-item {
+		margin: 15px 10px;
+		padding-top: 15px;
+		gap: 10px;
+	}
+	.news-video iframe {
+		width: 100%;
+		height: auto;
+	}
+	.news-text h2 {
+		font-size: 18px;
+	}
+	.news-text h3 {
+		font-size: 16px;
+	}
+	.comments-section {
+		margin: 50px auto;
+		padding: 15px;
+	}
+	.add-comment input {
+		width: 100%;
+		margin-bottom: 10px;
+	}
+	.add-comment button {
+		width: 100%;
+		font-size: 14px;
+	}
+	footer {
+		margin: 20px;
+		padding: 15px;
+	}
+	#footer-links {
+		-webkit-box-orient: vertical;
+		-webkit-box-direction: normal;
+		    -ms-flex-direction: column;
+		        flex-direction: column;
+		gap: 15px;
+	}
+}
+@media (max-width: 800px) {
+	header {
+		-ms-flex-wrap: wrap;
+		    flex-wrap: wrap;
+		padding: 10px 0;
+		gap: 5px;
+	}
+	#logo {
+		width: 50px;
+	}
+	nav ul {
+		padding-left: 15px;
+		padding-right: 15px;
+		gap: 12px;
+		-ms-flex-wrap: wrap;
+		    flex-wrap: wrap;
+		-webkit-box-pack: center;
+		    -ms-flex-pack: center;
+		        justify-content: center;
+	}
+	.signin a, nav a {
+		font-size: 12px;
+		padding: 8px 12px;
+	}
+	.signin ul {
+		gap: 8px;
+	}
+	h1 {
+		font-size: 48px;
+	}
+	.news-container {
+		padding: 15px;
+	}
+	.news-item {
+		-webkit-box-orient: horizontal;
+		-webkit-box-direction: normal;
+		    -ms-flex-direction: row;
+		        flex-direction: row;
+		-webkit-box-align: center;
+		    -ms-flex-align: center;
+		        align-items: center;
+		margin: 30px 15px;
+		padding-top: 30px;
+	}
+	.news-video {
+		width: 150px;
+		height: 100px;
+	}
+	.news-text {
+		width: 100%;
+	}
+	footer {
+		margin: 20px;
+		padding: 20px 15px;
+		-webkit-box-orient: vertical;
+		-webkit-box-direction: normal;
+		    -ms-flex-direction: column;
+		        flex-direction: column;
+		-webkit-box-align: start;
+		    -ms-flex-align: start;
+		        align-items: flex-start;
+		gap: 20px;
+	}
+	#footer-links {
+		-webkit-box-orient: horizontal;
+		-webkit-box-direction: normal;
+		    -ms-flex-direction: row;
+		        flex-direction: row;
+		gap: 20px;
+		width: 100%;
+	}
+	#links, #privacy, #sites {
+		width: 100%;
+	}
+	#links ul {
+		-webkit-box-orient: horizontal;
+		-webkit-box-direction: normal;
+		    -ms-flex-direction: row;
+		        flex-direction: row;
+		-webkit-box-pack: start;
+		    -ms-flex-pack: start;
+		        justify-content: flex-start;
+		gap: 15px;
+	}
+	.add-comment input {
+		width: 60%;
+		margin-bottom: 10px;
+	}
+	.add-comment button {
+		width: 20%;
+		font-size: 10px;
+	}
+}
+@media (max-width: 480px) {
+	body {
+		padding-top: 80px;
+	}
+	header {
+		padding: 8px 0;
+		-ms-flex-pack: distribute;
+		    justify-content: space-around;
+		gap: 8px;
+	}
+	#logo {
+		width: 30px;
+		margin-left: 5px;
+	}
+	nav ul {
+		gap: 2px;
+		-webkit-box-orient: horizontal;
+		-webkit-box-direction: normal;
+		    -ms-flex-direction: row;
+		        flex-direction: row;
+		-ms-flex-wrap: wrap;
+		    flex-wrap: wrap;
+		-webkit-box-pack: start;
+		    -ms-flex-pack: start;
+		        justify-content: flex-start;
+		width: 100%;
+	}
+	.signin a, nav a {
+		font-size: 8px;
+		padding: 2px;
+		display: -webkit-box;
+		display: -ms-flexbox;
+		display: flex;
+		-webkit-box-orient: horizontal;
+		-webkit-box-direction: normal;
+		    -ms-flex-direction: row;
+		        flex-direction: row;
+	}
+	h1 {
+		font-size: 32px;
+	}
+	h2 {
+		font-size: 20px;
+	}
+	.news-container {
+		padding: 10px;
+	}
+	.news-item {
+		margin: 15px 10px;
+		padding-top: 15px;
+		gap: 10px;
+	}
+	.news-video iframe {
+		width: 100%;
+		height: auto;
+	}
+	.news-text h2 {
+		font-size: 18px;
+	}
+	.news-text h3 {
+		font-size: 14px;
+	}
+	.news-text p {
+		font-size: 14px;
+	}
+	footer {
+		padding: 10px;
+		margin: 10px;
+		-webkit-box-orient: vertical;
+		-webkit-box-direction: normal;
+		    -ms-flex-direction: column;
+		        flex-direction: column;
+	}
+	#footer-links {
+		gap: 15px;
+	}
+	#links img, #logos img {
+		width: 20px;
+		height: 20px;
+		margin: 0 5px;
+	}
+}

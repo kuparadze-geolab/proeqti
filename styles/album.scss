@@ -1,0 +1,463 @@
+/*
+* Prefixed by https://autoprefixer.github.io
+* PostCSS: v8.4.14,
+* Autoprefixer: v10.4.7
+* Browsers: last 4 version
+*/
+
+@import "reset.scss";
+@import "variables.scss";
+@import url("https://cdn.web-fonts.ge/fonts/archyedt-bold/css/archyedt-bold.min.css");
+#logo {
+	width: 100px;
+	height: auto;
+}
+body {
+	background-color: $background-color;
+	font-family: $main-font;
+	padding-top: 120px;
+}
+footer,header {
+	display: -webkit-box;
+	display: -ms-flexbox;
+	display: flex;
+	-ms-flex-pack: distribute;
+	    justify-content: space-around;
+	-webkit-box-align: center;
+	    -ms-flex-align: center;
+	        align-items: center;
+}
+header {
+	background-color: $secondary-color;
+	position: fixed;
+	width: 100%;
+	border-bottom: 1px solid $borders;
+	top: 0;
+	z-index: 1000;
+}
+nav ul {
+	display: -webkit-box;
+	display: -ms-flexbox;
+	display: flex;
+	gap: 25px;
+	padding-left: 100px;
+	padding-right: 100px;
+}
+nav a,.signin a {
+	text-decoration: none;
+	color: $accent-color;
+	font-size: 22px;
+	display: inline-block;
+	padding: 10px;
+}
+.signin a {
+	border: 1px solid $borders;
+	border-radius: 10px;
+	padding: 5px;
+}
+nav a:hover {
+	-webkit-box-shadow: 0 0 10px $borders;
+	        box-shadow: 0 0 10px $borders;
+	-webkit-transform: scale(1.05);
+	    -ms-transform: scale(1.05);
+	        transform: scale(1.05);
+	-webkit-transition: all 0.2s ease-in-out;
+	-o-transition: all 0.2s ease-in-out;
+	transition: all 0.2s ease-in-out;
+	border-radius: 10px;
+}
+.signin ul {
+	display: -webkit-box;
+	display: -ms-flexbox;
+	display: flex;
+	gap: 10px;
+}
+.signin a:hover {
+	-webkit-box-shadow: 0 0 10px $borders;
+	        box-shadow: 0 0 10px $borders;
+	-webkit-transform: scale(1.05);
+	    -ms-transform: scale(1.05);
+	        transform: scale(1.05);
+	-webkit-transition: all 0.1s ease-in-out;
+	-o-transition: all 0.1s ease-in-out;
+	transition: all 0.1s ease-in-out;
+}
+#active {
+	color: $text-color;
+	font-weight: 800;
+}
+footer {
+	padding: 20px;
+	margin: 40px 100px;
+	border-top: 2px solid $borders;
+}
+#footer-links {
+	display: -webkit-box;
+	display: -ms-flexbox;
+	display: flex;
+	-webkit-box-orient: horizontal;
+	-webkit-box-direction: normal;
+	    -ms-flex-direction: row;
+	        flex-direction: row;
+	gap: 50px;
+}
+#links,#links ul,#privacy,#sites {
+	display: -webkit-box;
+	display: -ms-flexbox;
+	display: flex;
+	-webkit-box-orient: vertical;
+	-webkit-box-direction: normal;
+	    -ms-flex-direction: column;
+	        flex-direction: column;
+}
+#links ul {
+	-webkit-box-orient: horizontal;
+	-webkit-box-direction: normal;
+	    -ms-flex-direction: row;
+	        flex-direction: row;
+}
+#footer-links a:hover,#links img:hover {
+	border-radius: 5px;
+}
+footer a {
+	margin: 5px 0;
+	padding: 5px;
+	text-decoration: none;
+	color: $text-color;
+}
+#links {
+	-webkit-box-align: center;
+	    -ms-flex-align: center;
+	        align-items: center;
+}
+#links img,#logos img {
+	width: 30px;
+	height: auto;
+	margin: 0 10px;
+	padding: 5px;
+}
+#logos img {
+	width: auto;
+	height: 40px;
+}
+.album-info {
+	display: -webkit-box;
+	display: -ms-flexbox;
+	display: flex;
+	-webkit-box-orient: horizontal;
+	-webkit-box-direction: normal;
+	    -ms-flex-direction: row;
+	        flex-direction: row;
+	margin-top: 20px;
+	gap: 20px;
+	-ms-flex-pack: distribute;
+	    justify-content: space-around;
+}
+.album-info img {
+	width: 300px;
+	height: auto;
+	border-radius: 10px;
+	-webkit-box-shadow: 0 0 15px $borders;
+	        box-shadow: 0 0 15px $borders;
+}
+.album-info p {
+	font-size: 18px;
+	line-height: 1.6;
+	width: 500px;
+}
+h1 {
+	font-size: 70px;
+	color: $text-color;
+	text-align: center;
+}
+h2 {
+	font-size: 30px;
+	color: $text-color;
+	margin-bottom: 20px;
+}
+.article {
+	max-width: 800px;
+	line-height: 1.7;
+	font-size: 16px;
+	text-align: left;
+	padding: 50px;
+	margin: 40px auto;
+}
+.article blockquote {
+	margin: 20px 0;
+	padding-left: 15px;
+	border-left: 3px solid #999;
+	color: #555;
+}
+.album-detail {
+	margin: 20px;
+	color: $text-color;
+	border: 1px solid $borders;
+	border-radius: 10px;
+	padding: 20px;
+}
+ol {
+	margin-top: 20px;
+	list-style-type: decimal;
+}
+.add-comment input {
+	-webkit-box-flex: 1;
+	    -ms-flex: 1;
+	        flex: 1;
+	padding: 8px;
+	margin-right: 10px;
+	width: 80%;
+	border: 1px solid $borders;
+	border-radius: 5px;
+}
+.add-comment button {
+	padding: 8px 14px;
+	cursor: pointer;
+	background-color: $secondary-color;
+	color: $text-color;
+	border: 1px solid $borders;
+	border-radius: 5px;
+}
+.comments-section {
+	max-width: 600px;
+	margin: 100px auto;
+	padding: 20px;
+	border: 1px solid $borders;
+	border-radius: 10px;
+}
+.comments-section h2 {
+	margin-bottom: 20px;
+}
+.comment {
+	border-bottom: 1px solid $secondary-color;
+	padding: 12px 0;
+}
+.comment-header {
+	display: -webkit-box;
+	display: -ms-flexbox;
+	display: flex;
+	-webkit-box-pack: justify;
+	    -ms-flex-pack: justify;
+	        justify-content: space-between;
+	font-size: 14px;
+	margin-bottom: 6px;
+}
+.username {
+	font-weight: 700;
+}
+.date {
+	color: $accent-color;
+}
+.comment-text {
+	font-size: 15px;
+	color: $comment-text;
+}
+#footer-links a:hover,#links img:hover,.signin a:hover {
+	-webkit-box-shadow: 0 0 10px $borders;
+	        box-shadow: 0 0 10px $borders;
+	-webkit-transform: scale(1.05);
+	    -ms-transform: scale(1.05);
+	        transform: scale(1.05);
+	-webkit-transition: all 0.1s ease-in-out;
+	-o-transition: all 0.1s ease-in-out;
+	transition: all 0.1s ease-in-out;
+}
+.tracklist {
+	margin: 40px 250px;
+}
+@media (max-width: 768px) {
+	body {
+		padding-top: 100px;
+	}
+	header {
+		padding: 10px 0;
+		gap: 10px;
+	}
+	#logo {
+		width: 80px;
+	}
+	nav ul {
+		padding-left: 15px;
+		padding-right: 15px;
+		gap: 12px;
+		-ms-flex-wrap: wrap;
+		    flex-wrap: wrap;
+		-webkit-box-pack: center;
+		    -ms-flex-pack: center;
+		        justify-content: center;
+	}
+	.signin a, nav a {
+		font-size: 15px;
+		padding: 8px 12px;
+	}
+	h1 {
+		font-size: 48px;
+	}
+	.album-info {
+		-webkit-box-orient: vertical;
+		-webkit-box-direction: normal;
+		    -ms-flex-direction: column;
+		        flex-direction: column;
+		-webkit-box-align: center;
+		    -ms-flex-align: center;
+		        align-items: center;
+	}
+	.album-info img {
+		width: 250px;
+	}
+	.album-info p {
+		width: 100%;
+		max-width: 500px;
+		font-size: 16px;
+	}
+	.article {
+		padding: 30px 20px;
+		max-width: 100%;
+	}
+	.comments-section {
+		max-width: 100%;
+		margin: 50px 20px;
+	}
+	.tracklist {
+		margin: 20px 20px;
+	}
+	footer {
+		margin: 20px;
+		padding: 20px 15px;
+		-webkit-box-orient: vertical;
+		-webkit-box-direction: normal;
+		    -ms-flex-direction: column;
+		        flex-direction: column;
+		-webkit-box-align: start;
+		    -ms-flex-align: start;
+		        align-items: flex-start;
+		gap: 20px;
+	}
+	#footer-links {
+		-webkit-box-orient: horizontal;
+		-webkit-box-direction: normal;
+		    -ms-flex-direction: row;
+		        flex-direction: row;
+		gap: 20px;
+		width: 100%;
+	}
+	#links, #privacy, #sites {
+		width: 100%;
+	}
+	#links ul {
+		-webkit-box-orient: horizontal;
+		-webkit-box-direction: normal;
+		    -ms-flex-direction: row;
+		        flex-direction: row;
+		-webkit-box-pack: start;
+		    -ms-flex-pack: start;
+		        justify-content: flex-start;
+		gap: 15px;
+	}
+	footer a {
+		margin: 3px 0;
+	}
+}
+@media (max-width: 480px) {
+	body {
+		padding-top: 80px;
+	}
+	header {
+		padding: 8px 0;
+		-ms-flex-pack: distribute;
+		    justify-content: space-around;
+		gap: 8px;
+	}
+	#logo {
+		width: 30px;
+		margin-left: 5px;
+	}
+	nav ul {
+		gap: 2px;
+		-webkit-box-orient: horizontal;
+		-webkit-box-direction: normal;
+		    -ms-flex-direction: row;
+		        flex-direction: row;
+		-ms-flex-wrap: wrap;
+		    flex-wrap: wrap;
+		-webkit-box-pack: start;
+		    -ms-flex-pack: start;
+		        justify-content: flex-start;
+		width: 100%;
+	}
+	.signin a, nav a {
+		font-size: 8px;
+		padding: 2px;
+		display: -webkit-box;
+		display: -ms-flexbox;
+		display: flex;
+		-webkit-box-orient: horizontal;
+		-webkit-box-direction: normal;
+		    -ms-flex-direction: row;
+		        flex-direction: row;
+	}
+	h1 {
+		font-size: 32px;
+	}
+	h2 {
+		font-size: 24px;
+	}
+	.album-detail {
+		margin: 10px;
+		padding: 15px;
+	}
+	.album-info {
+		gap: 10px;
+	}
+	.album-info img {
+		width: 100%;
+		max-width: 200px;
+		-webkit-box-shadow: 0 0 10px $borders;
+		        box-shadow: 0 0 10px $borders;
+	}
+	.album-info p {
+		width: 100%;
+		font-size: 14px;
+		line-height: 1.5;
+	}
+	.article {
+		padding: 15px 10px;
+		font-size: 14px;
+	}
+	ol {
+		list-style-position: inside;
+		padding-left: 0;
+	}
+	.add-comment input {
+		width: 60%;
+		margin-bottom: 10px;
+	}
+	.add-comment button {
+		width: 20%;
+		font-size: 10px;
+	}
+	.comments-section {
+		max-width: 100%;
+		margin: 30px 10px;
+		padding: 15px;
+	}
+	.tracklist {
+		margin: 20px 10px;
+	}
+	footer {
+		padding: 10px;
+		margin: 10px;
+		-webkit-box-orient: vertical;
+		-webkit-box-direction: normal;
+		    -ms-flex-direction: column;
+		        flex-direction: column;
+	}
+	#footer-links {
+		gap: 15px;
+	}
+	#links img, #logos img {
+		width: 20px;
+		height: 20px;
+		margin: 0 5px;
+	}
+}
